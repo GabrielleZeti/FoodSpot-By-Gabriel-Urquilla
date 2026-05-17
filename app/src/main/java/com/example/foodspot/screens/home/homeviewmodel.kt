@@ -25,7 +25,6 @@ class HomeViewModel(
 
     private fun loadRestaurants() {
         val restaurants = repository.getRestaurants()
-        // Agrupar dinámicamente por categorías (un restaurante puede aparecer en varias)
         val grouped = mutableMapOf<String, MutableList<Restaurant>>()
         restaurants.forEach { restaurant ->
             restaurant.categories.forEach { category ->
